@@ -8,7 +8,7 @@ This Wiki is designed to provide RAs with a clear understanding of our team's me
 New RAs should begin with the following sections:
 1. **[[Onboarding Checklist](https://github.com/AlexRieber/RA_Team/wiki/Onboarding-Checklist)]** – Initial steps to integrate into the team.
 2. **[[Technical Setup](https://github.com/AlexRieber/RA_Team/wiki/Technical-Setup)]** – Installation and configuration of R, RStudio, and essential packages.
-3. **[[Project Structure & Workflow](https://github.com/AlexRieber/RA_Team/wiki/Project-Structure-&-Workflow)]** – Guidelines on organizing projects, consistent with the [[Social Science Data Editors' template](https://github.com/social-science-data-editors/template_README/blob/release-candidate/templates/README.md)](https://github.com/social-science-data-editors/template_README/blob/release-candidate/templates/README.md).
+3. **[[Project Structure & Workflow](https://github.com/AlexRieber/RA_Team/wiki/Project-Structure-&-Workflow)]** – Guidelines on organizing projects, consistent with the [[Social Science Data Editors' template](https://github.com/social-science-data-editors/template_README/blob/release-candidate/templates/README.md).
 4. **[[Data Analysis with tidyverse](https://github.com/AlexRieber/RA_Team/wiki/_new#)](#)** – Best practices for data manipulation and analysis using the tidyverse.
 5. **[[Documentation with Quarto](https://github.com/AlexRieber/RA_Team/wiki/_new#)](#)** – Instructions on using Quarto for creating dynamic and reproducible reports.
 
