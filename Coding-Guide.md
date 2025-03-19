@@ -1,6 +1,6 @@
 ## Introduction
 
-This guide outlines the key principles we follow in writing and maintaining code, based on best practices in computational social science. The primary reference for our coding philosophy is *[[Code and Data for the Social Sciences](http://web.stanford.edu/~gentzkow/research/CodeAndData.pdf)](http://web.stanford.edu/~gentzkow/research/CodeAndData.pdf)* (especially the Code Style appendix and chapters 1, 2, 6, and 7). The goal is to ensure clarity, maintainability, and reproducibility in all research projects.
+This guide outlines the key principles we follow in writing and maintaining code, based on best practices in computational social science. The primary reference for our coding philosophy is **[Code and Data for the Social Sciences](http://web.stanford.edu/~gentzkow/research/CodeAndData.pdf)]** (especially the Code Style appendix and chapters 1, 2, 6, and 7). The goal is to ensure clarity, maintainability, and reproducibility in all research projects.
 
 ---
 
@@ -101,17 +101,15 @@ This guide outlines the key principles we follow in writing and maintaining code
 
 ## 4. Language-Specific Style Guides
 
-[R](https://style.tidyverse.org/)efer to our detailed style guides for each language:
-- **[Python](#)**
+Refer to our detailed style guides for each language:
+- **[Python](https://docs.python-guide.org/)**
 - **[R](https://style.tidyverse.org/)**
-- **[[Stata](https://github.com/AlexRieber/RA_Team/wiki/_new#)](#)**
-- **[[C](https://github.com/AlexRieber/RA_Team/wiki/_new#)](#)**
+- **[Julia](https://docs.julialang.org/en/v1/manual/style-guide/)**
 
 ---
 
 ## 5. Further Resources
 
 - *[[Code and Data for the Social Sciences](http://web.stanford.edu/~gentzkow/research/CodeAndData.pdf)](http://web.stanford.edu/~gentzkow/research/CodeAndData.pdf)*
-- *Refactoring: Improving the Design of Existing Code* ([[Guide](https://github.com/AlexRieber/RA_Team/wiki/_new#)](#))
 - [[PEP 8 - Python Style Guide](https://peps.python.org/pep-0008/)](https://peps.python.org/pep-0008/)
 - [[Tidyverse R Style Guide](https://style.tidyverse.org/)](https://style.tidyverse.org/)
